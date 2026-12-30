@@ -1,0 +1,229 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+<head>
+	<title>Accumulator Cart | Haniya Khan</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	<style>
+		.cart-gallery, .cart-layout {
+			display: grid;
+			gap: 1.5rem;
+		}
+
+		.cart-gallery {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+
+		.cart-layout {
+			grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+			align-items: center;
+		}
+
+		.cart-media {
+			margin: 0 0 2em;
+		}
+
+		.cart-media img {
+			display: block;
+			width: 100%;
+			aspect-ratio: 4 / 3;
+			object-fit: contain;
+			background: #281f43;
+		}
+
+		.cart-gallery > .cart-media:nth-child(-n + 2) img,
+		.cart-layout .cart-media img {
+			background: transparent;
+		}
+
+		.cart-media figcaption {
+			margin-top: 0.5rem;
+			color: #d4d4ef;
+			text-align: center;
+		}
+
+		#cart-overview {
+			background-color: #45376c;
+		}
+
+		#cart-assembly {
+			background-color: #3a2d5d;
+		}
+
+		#cart-layout {
+			background-color: #302550;
+		}
+
+		#cart-parking,
+		#header:not(.alt) {
+			background-color: #281f43;
+		}
+
+		#footer {
+			background-color: #1f1834;
+		}
+
+		#menu {
+			background-color: rgba(31, 24, 52, 0.9);
+		}
+
+		@media (max-width: 736px) {
+			.cart-gallery, .cart-layout {
+				grid-template-columns: minmax(0, 1fr);
+			}
+
+			.cart-gallery .cart-media {
+				margin-bottom: 0;
+			}
+
+			.cart-gallery {
+				margin-bottom: 2em;
+			}
+		}
+	</style>
+</head>
+<body class="is-preload">
+	<div id="wrapper">
+		<header id="header" class="alt style2">
+			<a href="index.html" class="logo"><strong>Haniya Khan</strong></a>
+			<nav>
+				<a href="#menu">Menu</a>
+			</nav>
+		</header>
+
+		<nav id="menu">
+			<ul class="links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="project-1.html">Embedded Game</a></li>
+				<li><a href="project-2.html">Accumulator Cart</a></li>
+			</ul>
+		</nav>
+
+		<section id="banner" class="style2 landing-banner">
+			<div class="inner">
+				<span class="image">
+					<img src="images/pic07.jpg" alt="" />
+				</span>
+				<header class="major">
+					<h1>Accumulator Cart</h1>
+				</header>
+				<div class="content">
+					<p>A modular cart designed to transport an accumulator and inverter at competitions.</p>
+				</div>
+			</div>
+		</section>
+
+		<main id="main">
+			<section id="cart-overview">
+				<div class="inner">
+					<header class="major">
+						<h2>Overview</h2>
+					</header>
+					<p>I designed a two-tier cart to transport our accumulator and inverter at competitions. Lifting the handle lets the cart roll on two wheels. Setting it down brings the rear support to the floor to help keep the cart in place.</p>
+				</div>
+			</section>
+
+			<section id="cart-assembly">
+				<div class="inner">
+					<header class="major">
+						<h2>Assembly Design</h2>
+					</header>
+					<p>The cart needed to be light, affordable, and easy to put together.</p>
+					<ul>
+						<li><strong>Frame and decks</strong> — Aluminum extrusion keeps the frame light, and plywood gives both decks a flat, low-cost surface.</li>
+						<li><strong>Assembly</strong> — The cart uses over 50 off-the-shelf parts. Standard brackets slide into position along the extrusion slots and bolt in place.</li>
+					</ul>
+
+					<!-- Image 1: replace the placeholder with Screenshot 2026-12-29 224804.png. -->
+					<!-- Image 2: replace the placeholder with Screenshot 2026-12-29 224735.png. -->
+					<!-- Image 3: replace the placeholder with Screenshot 2026-12-29 224701.png. -->
+					<div class="cart-gallery">
+						<figure class="cart-media">
+							<img src="images/Cart_Handle.png" alt="CAD render of the accumulator cart" />
+							<figcaption>Handle and upper platform</figcaption>
+						</figure>
+						<figure class="cart-media">
+							<img src="images/Cart_Base.png" alt="CAD render of the accumulator cart" />
+							<figcaption>Lower platform and wheels</figcaption>
+						</figure>
+						<figure class="cart-media">
+							<img src="images/Cart_Bottom.png" alt="CAD render of the accumulator cart" />
+							<figcaption>Underside and bracket connections</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<section id="cart-layout">
+				<div class="inner cart-layout">
+					<div>
+						<header class="major">
+							<h2>Final CAD Assembly</h2>
+						</header>
+						<p>I laid out the two decks in CAD around the space needed for the accumulator and inverter, then fitted the handle and rear support to the frame. We chose larger wheels and moved them closer to the middle of the cart so they could carry more of the load when the handle was lifted.</p>
+					</div>
+					<!-- Image 4: replace the placeholder with Screenshot 2026-12-29 224634.png. -->
+					<figure class="cart-media">
+						<img src="images/Cart_Full_Assembly.png" alt="CAD render of the accumulator cart" />
+						<figcaption>Complete accumulator cart assembly</figcaption>
+					</figure>
+				</div>
+			</section>
+
+			<section id="cart-parking">
+				<div class="inner">
+					<header class="major">
+						<h2>Design Challenge: Dead Man’s Stop</h2>
+					</header>
+					<p>The cart would spend most of its time parked, so it needed a dead man’s stop. The cart had to stay put when the handle was down and roll only when someone lifted it. The challenge was figuring out how to do that within our budget and schedule.</p>
+					<p>I first considered keeping four wheels and adding a handle-operated brake, like on an airport luggage cart. That added too much cost and complexity, so we compared a fixed support at the front with one at the rear.</p>
+					<p>We chose the rear support so lifting the handle would lift it clear of the floor. Given the cart’s size and shape, we also used larger wheels closer to the middle so they could carry more of the load and make the cart easier to move.</p>
+				</div>
+			</section>
+
+		</main>
+
+<footer id="footer">
+  <div class="inner">
+    <div class="row">
+      <div class="col-6 col-12-small">
+        <h3>Contact</h3>
+        <p>
+          <a href="mailto:khanh188@mcmaster.ca">khanh188@mcmaster.ca</a><br>
+          <a href="tel:+16473025348">(647) 302-5348</a>
+        </p>
+      </div>
+
+      <div class="col-6 col-12-small">
+        <h3>Location</h3>
+        <p>Mississauga, ON</p>
+      </div>
+    </div>
+
+    <ul class="copyright">
+      <li>&copy; Haniya Khan</li>
+      <li>Design by <a href="https://html5up.net">HTML5 UP</a></li>
+    </ul>
+  </div>
+</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

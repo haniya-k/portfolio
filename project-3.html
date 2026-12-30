@@ -1,0 +1,273 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+<head>
+	<title>Scissor Lift for Container Sorting | Haniya Khan</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	<style>
+		.lift-gallery {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			gap: 1.5rem;
+		}
+
+		.lift-gallery--pair {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		.lift-media {
+			margin: 0;
+		}
+
+		.lift-media img {
+			display: block;
+			width: 100%;
+			aspect-ratio: 4 / 3;
+			object-fit: contain;
+			background: rgba(0, 0, 0, 0.18);
+		}
+
+		.lift-media figcaption {
+			margin-top: 0.5rem;
+			color: #e7d5e0;
+			text-align: center;
+		}
+
+		#lift-overview {
+			background-color: #493345;
+		}
+
+		#lift-sketches {
+			background-color: #423045;
+		}
+
+		#lift-sketches > .inner {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
+			align-items: center;
+			gap: 1.25rem;
+			padding-block: 1.5rem;
+		}
+
+		#lift-sketches p {
+			margin-bottom: 0;
+		}
+
+		#lift-sketches .lift-gallery {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 0.75rem;
+		}
+
+		#lift-sketches .lift-media img {
+			aspect-ratio: 1;
+			background: #fff;
+		}
+
+		#lift-sketches figcaption {
+			font-size: 0.875rem;
+		}
+
+		#lift-design {
+			background-color: #3b2b40;
+		}
+
+		#lift-challenge {
+			background-color: #35273c;
+		}
+
+		#lift-prototype,
+		#header:not(.alt) {
+			background-color: #302438;
+		}
+
+		#footer {
+			background-color: #241b2e;
+		}
+
+		#menu {
+			background-color: rgba(36, 27, 46, 0.9);
+		}
+
+		@media (max-width: 736px) {
+			#lift-sketches > .inner,
+			.lift-gallery {
+				grid-template-columns: minmax(0, 1fr);
+			}
+
+			#lift-sketches .lift-gallery {
+				width: 100%;
+				max-width: 20rem;
+			}
+		}
+	</style>
+</head>
+<body class="is-preload">
+	<div id="wrapper">
+		<header id="header" class="alt style3">
+			<a href="index.html" class="logo"><strong>Haniya Khan</strong></a>
+			<nav>
+				<a href="#menu">Menu</a>
+			</nav>
+		</header>
+
+		<nav id="menu">
+			<ul class="links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="project-1.html">Embedded Game</a></li>
+				<li><a href="project-2.html">Accumulator Cart</a></li>
+			</ul>
+		</nav>
+
+		<section id="banner" class="style3 landing-banner">
+			<div class="inner">
+				<span class="image">
+					<img src="images/pic07.jpg" alt="" />
+				</span>
+				<header class="major">
+					<h1>Scissor Lift for Container Sorting</h1>
+				</header>
+				<div class="content">
+					<p>A linear-actuator-driven lift that tips a hopper to unload sorted containers into their bins.</p>
+				</div>
+			</div>
+		</section>
+
+		<main id="main">
+			<section id="lift-overview">
+				<div class="inner">
+					<header class="major">
+						<h2>Overview</h2>
+					</header>
+					<p>Our team designed a robotic system to identify, load, and sort containers for recycling or disposal. My work focused on the unloading mechanism, which had to fit between the base and the hopper, tip the hopper far enough to empty it, and meet a mass limit of under 90 g.</p>
+					<div class="lift-gallery lift-gallery--pair">
+						<figure class="lift-media">
+							<img src="images/Fork_Lift_Full.png" alt="Built scissor lift holding the hopper at an angle above the base" />
+							<figcaption>Complete prototype with hopper</figcaption>
+						</figure>
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Assembly.png" alt="CAD assembly showing the hopper, scissor linkage, and actuator on the base" />
+							<figcaption>Complete assembly in Autodesk Inventor</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<section id="lift-sketches">
+				<div class="inner">
+					<div>
+						<header class="major">
+							<h2>Concept Sketches</h2>
+						</header>
+						<p>I sketched a linear-actuator scissor lift and a rotary three-link mechanism. We chose the scissor lift for its compact layout, ease of installation, and potential for greater lift height.</p>
+					</div>
+					<div class="lift-gallery">
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Sketch.png" alt="Hand sketch showing a linear actuator extending a crossed linkage beneath the hopper" loading="lazy" />
+							<figcaption>Linear actuator</figcaption>
+						</figure>
+						<figure class="lift-media">
+							<img src="images/Lift_Sketch_One.png" alt="Hand sketch showing a rotary actuator driving a three-link mechanism beneath the hopper" loading="lazy" />
+							<figcaption>Rotary actuator</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<section id="lift-design">
+				<div class="inner">
+					<header class="major">
+						<h2>CAD Design</h2>
+					</header>
+					<p>I modeled the half-slider in Autodesk Inventor. Its slot guides the end of a scissor link as the hopper pivots. Each team member modeled a different part, and we coordinated how the parts would fit together.</p>
+					<div class="lift-gallery">
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Slider.png" alt="CAD model of the half-slider with a long guide slot and two mounting tabs" loading="lazy" />
+							<figcaption>Half-slider I modeled</figcaption>
+						</figure>
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Linkage.png" alt="CAD model of a straight scissor link with three pivot holes" loading="lazy" />
+							<figcaption>Scissor link</figcaption>
+						</figure>
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Pivot_Bracket.png" alt="CAD model of a mounting bracket with two upright pivot tabs" loading="lazy" />
+							<figcaption>Pivot bracket</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<section id="lift-prototype">
+				<div class="inner">
+					<header class="major">
+						<h2>Final Assembly and Fabrication</h2>
+					</header>
+					<p>We built the prototype with laser-cut and 3D-printed parts fastened with screws and bolts.</p>
+					<p>As team manager, I created the preliminary Gantt chart, led weekly design studio meetings, and coordinated with the instructional team.</p>
+					<div class="lift-gallery">
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Lowered.png" alt="Side view of the folded scissor linkage beneath the lowered hopper" loading="lazy" />
+							<figcaption>Final assembly with the hopper lowered</figcaption>
+						</figure>
+						<figure class="lift-media">
+							<img src="images/Scissor_Lift_Raised.png" alt="Side view of the extended scissor linkage tipping the hopper" loading="lazy" />
+							<figcaption>Final assembly with the actuator fully extended</figcaption>
+						</figure>
+						<figure class="lift-media">
+							<img src="images/Fork_Lift_Closeup.png" alt="Close-up of the assembled scissor links, blue half-slider, and actuator rod" loading="lazy" />
+							<figcaption>Fabricated linkage and half-slider</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<section id="lift-challenge">
+				<div class="inner">
+					<header class="major">
+						<h2>Design Challenge</h2>
+					</header>
+					<p>The hopper needed to tip far enough to empty into a bin. The linkage also had to fold into the space between the hopper and base when lowered. We had to get that range of motion while keeping the mechanism stable and under 90 g.</p>
+					<p>Our team wrote a Python program to control the linear actuator. We tested how fast the actuator moved and how far its rod needed to extend to unload the containers reliably.</p>
+					<p>We designed the scissor linkage around the actuator’s travel. We used different link lengths so the hopper could reach the required dump angle within that travel, and added two pivot brackets to improve stability.</p>
+				</div>
+			</section>
+		</main>
+
+		<footer id="footer">
+			<div class="inner">
+				<div class="row">
+					<div class="col-6 col-12-small">
+						<h3>Contact</h3>
+						<p>
+							<a href="mailto:khanh188@mcmaster.ca">khanh188@mcmaster.ca</a><br />
+							<a href="tel:+16473025348">(647) 302-5348</a>
+						</p>
+					</div>
+					<div class="col-6 col-12-small">
+						<h3>Location</h3>
+						<p>Mississauga, ON</p>
+					</div>
+				</div>
+				<ul class="copyright">
+					<li>&copy; Haniya Khan</li>
+					<li>Design by <a href="https://html5up.net">HTML5 UP</a></li>
+				</ul>
+			</div>
+		</footer>
+	</div>
+
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+</body>
+</html>

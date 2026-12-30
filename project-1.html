@@ -1,0 +1,165 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Landing - Forty by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+				<!-- Note: The "styleN" class below should match that of the banner element. -->
+					<header id="header" class="alt style1">
+						<a href="index.html" class="logo"><strong>Haniya Khan</strong></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="landing.html">Landing</a></li>
+							<li><a href="generic.html">Generic</a></li>
+							<li><a href="elements.html">Elements</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="#" class="button primary fit">Get Started</a></li>
+							<li><a href="#" class="button fit">Log In</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+				<!-- Note: The "styleN" class below should match that of the header element. -->
+					<section id="banner" class="style1 landing-banner">
+						<div class="inner">
+							<span class="image">
+								<img src="images/pic07.jpg" alt="" />
+							</span>
+							<header class="major">
+								<h1>Embedded Game: Bug in a Garden</h1>
+							</header>
+							<div class="content">
+								<p>An STM32-based arcade game built in C++ with Mbed, <br /> 
+								where two analog knobs steer a bug around flower obstacles to reach its apple in time. </p>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- One -->
+							<section id="one" style="background-color:  #33395a;">
+  								<div class="inner" style="padding-block: 3rem;">
+    								<header class="major">
+      								<h2>Overview</h2>
+    								</header>
+
+    								<p>I developed a game on an STM32 microcontroller that combines real-time gameplay with hardware controls and visual feedback.</p>
+
+    								<ul style="margin-bottom: 0;">
+      									<li>Input: The STM32 reads two potentiometer knobs through its analog-to-digital converter (ADC) to control the bug’s movement.</li>
+      									<li>Game logic: I wrote embedded C++ to handle movement, obstacles, scoring, and the 30-second countdown.</li>
+										<li>Level generation: Each round randomizes the bug’s starting position and obstacle layout, so players take a different route to the apple.</li>
+      									<li>Feedback: The LCD shows the score and time, while GPIO-controlled LEDs indicate whether the game is in progress, won, or lost.</li>
+    								</ul>
+ 								</div>
+							</section>
+
+						<!-- Two -->
+							<section id="two">
+  <div class="inner">
+    <div class="game-gallery">
+      <img src="images/Bug_Game_Start.webp" alt="Game start screen">
+      <img src="images/Bug_Game_Win.webp" alt="Gameplay with the timer running">
+      <img src="images/Bug_Game_Lose.webp" alt="Time-out screen with the red LED lit">
+      <img src="images/Bug_Game_End.webp" alt="Win screen with the blue LED lit">
+    </div>
+
+    <div class="game-instructions">
+      <p>Press Start to begin. Each round has a different starting position and obstacle layout.</p>
+      <p>Use the knobs to move the bug around the screen.</p>
+      <p>Reach the apple within 30 seconds and watch out for flowers!</p>
+    </div>
+  </div>
+</section>
+
+<section id="gameplay-demo">
+  <div class="inner" style="padding-block: 3rem;">
+    <header class="major">
+      <h2>Gameplay Demo</h2>
+    </header>
+
+    <video controls playsinline preload="metadata"
+           style="display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto;">
+      <source src="videos/Game_Playthrough.web.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+
+<section id="testing" style="background-color:  #21253c;">
+  <div class="inner">
+    <header class="major">
+      <h2>Design Challenge</h2>
+    </header>
+
+    <p>During gameplay testing, I noticed that the bug jittered on screen even when I held the knobs steady. Small fluctuations and noise in the potentiometer readings were being interpreted as movement, making the bug difficult to control.</p>
+
+    <p>Through trial and error, I found that implementing a moving average filter in C++ to smooth consecutive ADC readings, to give me the best balance between smooth movement and responsive controls.</p>
+
+    <p>Another option would have been to ignore changes below a fixed threshold. That could reduce jitter, but it could also cause the game to miss smaller knob adjustments.</p>
+  </div>
+</section>
+						
+
+				<!-- Contact -->
+ <footer id="footer" style="background-color:  #1a1e31;">
+  <div class="inner">
+    <div class="row">
+      <div class="col-6 col-12-small">
+        <h3>Contact</h3>
+        <p>
+          <a href="mailto:khanh188@mcmaster.ca">khanh188@mcmaster.ca</a><br>
+          <a href="tel:+16473025348">(647) 302-5348</a>
+        </p>
+      </div>
+
+      <div class="col-6 col-12-small">
+        <h3>Location</h3>
+        <p>Mississauga, ON</p>
+      </div>
+    </div>
+
+    <ul class="copyright">
+      <li>&copy; Haniya Khan</li>
+      <li>Design by <a href="https://html5up.net">HTML5 UP</a></li>
+    </ul>
+  </div>
+</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
