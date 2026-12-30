@@ -12,23 +12,36 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
-			.tiles article.other-projects {
-				width: 100%;
+			.tiles article.manual-press:before {
+				background-color: #8d82c4;
+			}
+
+			.tiles article.accumulator-cart:before {
+				background-color: #e7b788;
+			}
+
+			.tiles article.inlet-hood:before {
+				background-color: #a7bd89;
 			}
 
 			.tiles article.other-projects:before {
 				background-color: #87c5a4;
 			}
 
+			.tiles article.inlet-hood:hover:before,
+			.tiles article.inlet-hood:focus-within:before,
 			.tiles article.other-projects:hover:before,
 			.tiles article.other-projects:focus-within:before {
 				opacity: 0.75;
 			}
 
+			.tiles article.inlet-hood h3,
+			.tiles article.inlet-hood p,
 			.tiles article.other-projects h3 {
 				color: #172d24;
 			}
 
+			.tiles article.inlet-hood h3:after,
 			.tiles article.other-projects h3:after {
 				background-color: currentColor;
 			}
@@ -92,13 +105,13 @@
 										<p>An STM32-based arcade game built in C++ with Mbed, where two analog knobs steer a bug around flower obstacles to reach its apple in time. </p>
 									</header>
 								</article>
-								<article>
+								<article class="manual-press">
 									<span class="image">
-										<img src="images/Cart_Full_Assembly.png" alt="CAD render of the accumulator cart" />
+										<img src="images/Press_Assembly_View.webp" alt="CAD view of the manual press fixture" />
 									</span>
 									<header class="major">
-										<h3><a href="project-2.html" class="link">Accumulator Cart</a></h3>
-										<p>A modular cart for transporting an accumulator and inverter at competitions.</p>
+										<h3><a href="project-5.html" class="link">Manual Press Fixture</a></h3>
+										<p>SolidWorks design, fabrication, and validation of a manual press fixture.</p>
 									</header>
 								</article>
 								<article>
@@ -110,7 +123,16 @@
 										<p>A compact scissor lift that tips a hopper to unload sorted containers.</p>
 									</header>
 								</article>
-								<article>
+								<article class="accumulator-cart">
+									<span class="image">
+										<img src="images/Cart_Full_Assembly.png" alt="CAD render of the accumulator cart" />
+									</span>
+									<header class="major">
+										<h3><a href="project-2.html" class="link">Accumulator Cart</a></h3>
+										<p>A modular cart for transporting an accumulator and inverter at competitions.</p>
+									</header>
+								</article>
+								<article class="inlet-hood">
 									<span class="image">
 										<img src="images/Inlet_Hood_Outside.webp" alt="CAD render of the inlet transition hood" />
 									</span>

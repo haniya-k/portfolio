@@ -6,89 +6,75 @@
 -->
 <html lang="en">
 <head>
-	<title>Inlet Transition Hood | Haniya Khan</title>
+	<title>Manual Press Fixture | Haniya Khan</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<link rel="stylesheet" href="assets/css/main.css" />
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	<style>
-		.hood-gallery,
-		.hood-fabrication {
+		.press-gallery,
+		.press-build-layout {
 			display: grid;
-			grid-template-columns: repeat(2, minmax(0, 1fr));
 			gap: 1.5rem;
 		}
 
-		.hood-fabrication {
+		.press-gallery {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+
+		.press-build-layout {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
 			align-items: center;
 		}
 
-		.hood-media {
-			margin: 0;
+		.press-media {
+			margin: 0 0 2em;
 		}
 
-		.hood-fabrication .hood-media {
-			width: 100%;
-			max-width: 22rem;
-			justify-self: center;
-		}
-
-		.hood-media img {
+		.press-media img {
 			display: block;
 			width: 100%;
-			aspect-ratio: 1;
+			aspect-ratio: 4 / 3;
 			object-fit: contain;
-			background: rgba(0, 0, 0, 0.18);
 		}
 
-		.hood-fabrication .hood-media img {
-			aspect-ratio: 3 / 4;
-		}
-
-		.hood-media figcaption {
+		.press-media figcaption {
 			margin-top: 0.5rem;
-			color: #f2d9bf;
 			text-align: center;
 		}
 
-		#banner,
-		#banner h1 {
-			color: #2c2019;
+		@media (max-width: 736px) {
+			.press-gallery,
+			.press-build-layout {
+				grid-template-columns: minmax(0, 1fr);
+			}
 		}
 
-		#banner header.major > :first-child:after {
-			background-color: currentColor;
+		#press-overview {
+			background-color: #3a2d5d;
 		}
 
-		#hood-design {
-			background-color: #4b3529;
+		#press-design {
+			background-color: #302550;
 		}
 
-		#hood-fabrication,
-		#header,
-		#header.alt {
-			background-color: #3c2b23;
+		#press-build,
+		#header:not(.alt) {
+			background-color: #281f43;
 		}
 
 		#footer {
-			background-color: #2c2019;
+			background-color: #1f1834;
 		}
 
 		#menu {
-			background-color: rgba(44, 32, 25, 0.9);
-		}
-
-		@media (max-width: 736px) {
-			.hood-gallery,
-			.hood-fabrication {
-				grid-template-columns: minmax(0, 1fr);
-			}
+			background-color: rgba(31, 24, 52, 0.9);
 		}
 	</style>
 </head>
 <body class="is-preload">
 	<div id="wrapper">
-		<header id="header" class="alt style4">
+		<header id="header" class="alt style2">
 			<a href="index.html" class="logo"><strong>Haniya Khan</strong></a>
 			<nav>
 				<a href="#menu">Menu</a>
@@ -103,51 +89,68 @@
 			</ul>
 		</nav>
 
-		<section id="banner" class="style4 landing-banner">
+		<section id="banner" class="style2 landing-banner">
 			<div class="inner">
 				<span class="image">
 					<img src="images/pic07.jpg" alt="" />
 				</span>
 				<header class="major">
-					<h1>Inlet Transition Hood</h1>
+					<h1>Manual Press Fixture</h1>
 				</header>
 				<div class="content">
-					<p>Designed and fabricated a custom adapter to connect a 12 W fan to a rotary meter inlet.</p>
+					<p>A mechanical design co-op project that took a manually operated fixture from concept to a working assembly.</p>
 				</div>
 			</div>
 		</section>
 
 		<main id="main">
-			<section id="hood-design">
+			<section id="press-overview">
 				<div class="inner">
 					<header class="major">
-						<h2>CAD Design</h2>
+						<h2>Overview</h2>
 					</header>
-					<p>I measured the existing fan and rotary meter inlet, then used those dimensions to model the adapter in SOLIDWORKS. The design aligned the fan with the meter inlet and fit both components.</p>
-					<div class="hood-gallery">
-						<figure class="hood-media">
-							<img src="images/Inlet_Hood_Outside.webp" alt="CAD render of the tapered hood with a square flange and round outlet" />
-							<figcaption>Exterior view of the transition hood</figcaption>
+					<p>I led the design and build of a manual press fixture. The assembly combined off-the-shelf hardware with custom parts designed to fit together around the press mechanism.</p>
+					<div class="press-gallery">
+						<figure class="press-media">
+							<img src="images/Press_Assembly_View.webp" alt="Angled CAD view of the manual press and base" loading="lazy" />
+							<figcaption>Assembly overview</figcaption>
 						</figure>
-						<figure class="hood-media">
-							<img src="images/Inlet_Hood_Inside.webp" alt="CAD render looking through the square fan flange into the tapered passage" />
-							<figcaption>Fan-side view of the mounting flange and interior</figcaption>
+						<figure class="press-media">
+							<img src="images/Press_Assembly_Bottom_View.webp" alt="CAD view showing the underside of the press base" loading="lazy" />
+							<figcaption>Alternate assembly view</figcaption>
+						</figure>
+						<figure class="press-media">
+							<img src="images/Press_Assembly_Closeup.webp" alt="Close-up CAD view of the press lever and ram" loading="lazy" />
+							<figcaption>Mechanism detail</figcaption>
 						</figure>
 					</div>
 				</div>
 			</section>
 
-			<section id="hood-fabrication">
-				<div class="inner hood-fabrication">
+			<section id="press-design">
+				<div class="inner">
+					<header class="major">
+						<h2>CAD Design</h2>
+					</header>
+					<ul>
+						<li><strong>Assembly modeling</strong> — I modeled the custom parts in SolidWorks and built the full assembly with standard hardware and fasteners.</li>
+						<li><strong>Fit and motion</strong> — I reviewed how the parts fit and aligned in CAD and checked the movement of the press before fabrication.</li>
+						<li><strong>Manufacturing drawings</strong> — I prepared dimensioned drawings with tolerances for the parts that needed custom fabrication.</li>
+					</ul>
+				</div>
+			</section>
+
+			<section id="press-build">
+				<div class="inner press-build-layout">
 					<div>
 						<header class="major">
-							<h2>Prototyping and Fabrication</h2>
+							<h2>Fabrication and Validation</h2>
 						</header>
-						<p>We 3D printed one prototype before settling on the final design. We printed the adapter in Precise-PLA.</p>
+						<p>I sourced standard components and coordinated fabrication of the custom parts. Once the parts were ready, I assembled the press and checked that the mechanism operated as intended.</p>
 					</div>
-					<figure class="hood-media">
-						<img src="images/Inlet_Hood_Fabricated.webp" alt="Black 3D-printed hood fitted between the fan and rotary meter inlet" loading="lazy" />
-						<figcaption>Printed adapter installed between the fan and rotary meter</figcaption>
+					<figure class="press-media">
+						<img src="images/Press_Assembly_Fabricated.webp" alt="Fabricated manual press fixture on a workbench" loading="lazy" />
+						<figcaption>Assembled fixture</figcaption>
 					</figure>
 				</div>
 			</section>
